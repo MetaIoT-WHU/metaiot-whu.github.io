@@ -82,9 +82,10 @@
             <div class="citation-details">
                 <span class="citation-publisher">{{ .publisher | default "[no publisher info]" }}</span>
                 &nbsp;·&nbsp;
-                <span class="citation-date">{{ if .date }}{{ .date | dateFormat "02 Jan 2006" }}{{ else }}[no date
+                {{ $dateFormat := cond (eq .datePrecision "month") "Jan 2006" "02 Jan 2006" }}
+                <span class="citation-date">{{ if .date }}{{ .date | dateFormat $dateFormat }}{{ else }}[no date
                     info]{{ end }}</span>
-                &nbsp;·&nbsp;
+                {{ with .note }}&nbsp;·&nbsp;<span class="citation-note">{{ . }}</span>{{ end }}
             </div>
 
             {{/* Buttons */}}

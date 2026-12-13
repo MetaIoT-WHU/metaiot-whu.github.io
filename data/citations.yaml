@@ -1,5 +1,97 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- type: conference
+  title: 'Power Banks in Orbit: Architecting Laser Charging Constellations for Space
+    AI'
+  authors:
+  - Long Chen
+  - Cong Zhang
+  - Jingwen Yin
+  - Yi Ching Chou
+  - Hao Fang
+  - Haoyuan Zhao
+  - Qianfang Huang
+  - Xiaoyi Fan
+  - Zhe Chen
+  - Feng Lyu
+  - Wei Wang
+  - Jiangchuan Liu
+  publisher: ACM International Conference on Mobile Computing and Networking
+  date: '2027-10-01'
+  datePrecision: month
+  shortPublisher: ACM MobiCom'27
+  note: "CCF A \xB7 One of the top three networking conferences"
+  tags:
+  - MobiCom
+  plugin: sources.py
+  file: sources.yaml
+- type: conference
+  title: 'Re-Im: A Unified Coherent RF Interface for Battery-Free Sensor Tags'
+  authors:
+  - Xianan Zhang
+  - Senyang Li
+  - Lehuan Yang
+  - Yuan He
+  - Qian Zhang
+  - Wei Wang
+  publisher: ACM International Conference on Mobile Computing and Networking
+  date: '2027-10-01'
+  datePrecision: month
+  co-author: true
+  shortPublisher: ACM MobiCom'27
+  note: "CCF A \xB7 One of the top three networking conferences"
+  tags:
+  - MobiCom
+  plugin: sources.py
+  file: sources.yaml
+- type: conference
+  title: 'RaForge: Physics-Structured Prior-Modulated Diffusion for LiDAR-to-Radar
+    Range-Azimuth Spectrum Simulation'
+  authors:
+  - Shengpeng Wang
+  - Chunshen Li
+  - Zitao Ye
+  - Fei Xiao
+  - Wei Wang
+  publisher: Proceedings of the AAAI Conference on Artificial Intelligence
+  date: '2027-02-01'
+  datePrecision: month
+  co-author: true
+  shortPublisher: AAAI'27
+  note: "CCF A \xB7 Accepted \xB7 Acceptance rate: 13.2%"
+  buttons:
+  - type: website
+    text: Project
+    link: https://shengpeng.wang/raforge/
+  - type: video
+    text: Demo
+    link: https://shengpeng.wang/assets/research/papers/raforge-manipulation-full-frame.mp4
+  tags:
+  - AAAI
+  plugin: sources.py
+  file: sources.yaml
+- type: conference
+  title: 'RNP-ICP: Probabilistic Doppler-Aware Point Cloud Registration under Anisotropic
+    Radar Uncertainty'
+  authors:
+  - Chunshen Li
+  - Shengpeng Wang
+  - Fei Xiao
+  - Wei Wang
+  publisher: Proceedings of the AAAI Conference on Artificial Intelligence
+  date: '2027-02-01'
+  datePrecision: month
+  co-author: true
+  shortPublisher: AAAI'27
+  note: "CCF A \xB7 Accepted \xB7 Acceptance rate: 13.2%"
+  buttons:
+  - type: website
+    text: System diagram
+    link: https://shengpeng.wang/assets/research/projects/rnp-icp.webp
+  tags:
+  - AAAI
+  plugin: sources.py
+  file: sources.yaml
 - url: https://eccv.ecva.net/virtual/2026/poster/4409
   type: conference
   title: Mitigating Radar-Inertial Calibration Ambiguities via SO(3) Manifold Steering
